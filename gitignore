@@ -1,0 +1,19 @@
+# Raw OULAD data
+vle_dataset_csv*/
+vle_dataset_csv*.zip
+*.csv
+*.xlsx
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
+Dataset
